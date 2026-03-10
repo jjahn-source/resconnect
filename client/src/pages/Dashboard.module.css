@@ -1,0 +1,235 @@
+.page {
+  animation: fadeIn 0.3s ease both;
+}
+
+/* Welcome Banner */
+.welcomeBanner {
+  background: var(--sidebar-bg);
+  background-image: radial-gradient(circle at 80% 50%, rgba(79,70,229,0.15) 0%, transparent 60%),
+    radial-gradient(circle, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: auto, 24px 24px;
+  color: #E2E8F0;
+  padding: 28px 32px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #131929;
+}
+
+.welcomeBanner::after {
+  content: 'RC';
+  position: absolute;
+  right: 32px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Syne', sans-serif;
+  font-size: 80px;
+  font-weight: 800;
+  color: rgba(255,255,255,0.03);
+  pointer-events: none;
+  line-height: 1;
+}
+
+.welcomeBanner h1 {
+  margin: 0 0 6px;
+  font-family: 'Syne', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.welcomeBanner p {
+  margin: 0;
+  opacity: 0.55;
+  font-size: 13px;
+}
+
+/* Stats Grid */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.statCard {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  transition: box-shadow 0.2s, transform 0.2s;
+  border: 1px solid var(--border);
+  animation: fadeIn 0.4s ease both;
+}
+
+.statCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.statLeft {
+  flex: 1;
+}
+
+.statValue {
+  font-family: 'Syne', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1;
+  margin-bottom: 4px;
+  letter-spacing: -1px;
+}
+
+.statLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.statIconWrap {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* Grid row */
+.gridRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+/* Section cards */
+.section {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 22px 24px;
+  box-shadow: var(--card-shadow);
+  border: 1px solid var(--border);
+}
+
+.sectionTitle {
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  letter-spacing: -0.2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Notification items */
+.notificationItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  transition: padding-left 0.15s;
+}
+
+.notificationItem:hover {
+  padding-left: 4px;
+}
+
+.notificationItem:last-child {
+  border-bottom: none;
+}
+
+.notifDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.notifDot.success { background: var(--green); }
+.notifDot.warning { background: var(--amber); }
+.notifDot.info { background: var(--blue); }
+.notifDot.reminder { background: var(--purple); }
+
+.notifMessage {
+  flex: 1;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  font-size: 12.5px;
+}
+
+.notifUnread {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Event rows */
+.eventRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  transition: padding-left 0.15s;
+}
+
+.eventRow:hover {
+  padding-left: 4px;
+}
+
+.eventRow:last-child {
+  border-bottom: none;
+}
+
+.eventName {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.eventDate {
+  color: var(--text-muted);
+  font-size: 11.5px;
+}
+
+.eventBadge {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--accent-dim);
+  color: var(--accent);
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.emptyState {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 24px;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .gridRow { grid-template-columns: 1fr; }
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+}

@@ -1,0 +1,223 @@
+.loginPage {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  background: var(--sidebar-bg);
+}
+
+/* Left panel */
+.loginLeft {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+  background-image: radial-gradient(circle at 30% 60%, rgba(79,70,229,0.18) 0%, transparent 50%),
+    radial-gradient(circle, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: auto, 28px 28px;
+  background-color: var(--sidebar-bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.leftBrand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 48px;
+}
+
+.leftLogoMark {
+  width: 40px;
+  height: 40px;
+  background: var(--accent);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  color: white;
+  box-shadow: 0 0 0 4px rgba(79,70,229,0.2);
+}
+
+.leftLogoText {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+  color: #E2E8F0;
+  letter-spacing: -0.3px;
+}
+
+.leftHeadline {
+  font-family: 'Syne', sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  color: #F1F5F9;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  margin-bottom: 16px;
+  max-width: 420px;
+}
+
+.leftSub {
+  font-size: 15px;
+  color: #4A5A77;
+  line-height: 1.6;
+  max-width: 380px;
+}
+
+.leftDecor {
+  position: absolute;
+  bottom: 40px;
+  left: 60px;
+  font-family: 'Syne', sans-serif;
+  font-size: 11px;
+  color: #2D3A55;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Right panel - card */
+.loginCard {
+  background: #F4F6F9;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px 44px;
+  border-left: 1px solid #131929;
+}
+
+.cardHeading {
+  margin-bottom: 32px;
+}
+
+.cardTitle {
+  font-family: 'Syne', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.3px;
+  margin: 0 0 6px;
+}
+
+.cardSub {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.input {
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  font-size: 14px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  outline: none;
+  background: var(--card-bg);
+  color: var(--text-primary);
+}
+
+.input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-dim);
+}
+
+.submitBtn {
+  padding: 12px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+  margin-top: 4px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: 0.2px;
+}
+
+.submitBtn:hover {
+  background: var(--accent-light);
+  box-shadow: 0 4px 16px var(--accent-glow);
+  transform: translateY(-1px);
+}
+
+.submitBtn:active {
+  transform: translateY(0);
+}
+
+.submitBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.error {
+  background: var(--red-dim);
+  color: var(--red);
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  border: 1px solid rgba(239,68,68,0.2);
+}
+
+.toggleLink {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.toggleLink button {
+  background: none;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 0;
+  margin-left: 4px;
+}
+
+.toggleLink button:hover {
+  text-decoration: underline;
+}
+
+/* Responsive: stack on mobile */
+@media (max-width: 700px) {
+  .loginPage {
+    grid-template-columns: 1fr;
+  }
+  .loginLeft {
+    display: none;
+  }
+  .loginCard {
+    padding: 40px 28px;
+    border-left: none;
+    background: var(--content-bg);
+    min-height: 100vh;
+    justify-content: center;
+  }
+}

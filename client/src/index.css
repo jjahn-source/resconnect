@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Brand */
+  --accent: #4F46E5;
+  --accent-light: #6366F1;
+  --accent-dim: rgba(79, 70, 229, 0.12);
+  --accent-glow: rgba(79, 70, 229, 0.25);
+
+  /* Sidebar */
+  --sidebar-bg: #070B14;
+  --sidebar-border: #131929;
+  --sidebar-item-hover: #0E1526;
+  --sidebar-item-active: #111B33;
+  --sidebar-text: #6B7A99;
+  --sidebar-text-active: #E2E8F0;
+  --sidebar-width: 220px;
+
+  /* Navbar */
+  --navbar-bg: rgba(255,255,255,0.92);
+  --navbar-border: #E8ECF4;
+  --navbar-height: 56px;
+
+  /* Content */
+  --content-bg: #F3F5FA;
+  --card-bg: #FFFFFF;
+  --card-shadow: 0 1px 3px rgba(15,23,42,0.06), 0 4px 16px rgba(15,23,42,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(15,23,42,0.1), 0 12px 40px rgba(15,23,42,0.07);
+
+  /* Text */
+  --text-primary: #0D1117;
+  --text-secondary: #6B7280;
+  --text-muted: #9CA3AF;
+
+  /* Border */
+  --border: #E5E9F2;
+  --border-strong: #CBD2E1;
+
+  /* Status colors */
+  --green: #10B981;
+  --green-dim: rgba(16, 185, 129, 0.1);
+  --amber: #F59E0B;
+  --amber-dim: rgba(245, 158, 11, 0.1);
+  --red: #EF4444;
+  --red-dim: rgba(239, 68, 68, 0.1);
+  --blue: #3B82F6;
+  --blue-dim: rgba(59, 130, 246, 0.1);
+  --purple: #8B5CF6;
+  --purple-dim: rgba(139, 92, 246, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background: var(--content-bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 14px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #9CA3AF; }
+
+/* Smooth scrolling */
+* { scroll-behavior: smooth; }
+
+/* Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
